@@ -1,0 +1,9 @@
+streamlit
+tensorflow>=2.10
+scikit-learn
+pandas
+numpy
+matplotlib
+joblib
+shap
+requests
